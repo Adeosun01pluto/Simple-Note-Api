@@ -1,0 +1,26 @@
+### Create a new note
+POST http://localhost:3000/notes
+Content-Type: application/json
+
+{
+    "title": "My first note",
+    "content": "This is a test note created with REST Client."
+}
+
+### Get all notes
+GET http://localhost:3000/notes
+
+### Get a single note (replace with a real ID)
+GET http://localhost:3000/notes/{{noteId}}
+
+### Update a note (replace with a real ID)
+PUT http://localhost:3000/notes/{{noteId}}
+Content-Type: application/json
+
+{
+    "title": "My updated note",
+    "content": "The content has been changed."
+}
+
+### Delete a note (replace with a real ID)
+DELETE http://localhost:3000/notes/{{noteId}}
